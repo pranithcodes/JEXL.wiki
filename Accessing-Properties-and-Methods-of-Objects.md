@@ -67,5 +67,24 @@ EMPLOYEE NAME ::Falcon
  EMPLOYEE SALARY ::100000
  EMPLOYEE NAME :: Iron Man
 
+***
 
+
+**Accessing Methods: **
+
+JEXL allows you to access any methods of a Java Object using (.) Operator. 
+
+	public static void main(String[] args) {
+		JexlEngine jexl = new JexlBuilder().create();
+
+		JexlContext context = new MapContext();
+
+		Employee employee = new Employee("Falcon", 100000);
+
+		context.set("employee", employee);
+		context.set("out", System.out);
+
+		JexlExpression e = jexl.createExpression("out.println(\" Length of EMPLOYEE NAME ::\" + employee.getLengthOfName())");
+		e.evaluate(context);
+	}
 
