@@ -1,1 +1,1 @@
-Welcome to the Libgdx wiki!
+Welcome to the JEXL wiki!
