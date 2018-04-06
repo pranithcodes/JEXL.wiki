@@ -2,39 +2,34 @@ In this session we will write a simple JEXl program with maven.
 
 ***
 
-	Step 1: Create a maven project with “maven-archetype-quickstart” as archetype.
-        Step 2: Add the “commons-jexl3” dependency to the project. 
-          _           <dependency>_
-			_<groupId>org.apache.commons</groupId>_
-			_<artifactId>commons-jexl3</artifactId>_
-			_<version>3.0</version>_
-		    _</dependency>_
+Step 1: Create a maven project with “maven-archetype-quickstart” as archetype.
 
-	Step 3:  Create a new class “JexlDemoSystemOut” in the pacakge “com.mine.learning.dvipa” and add the following code. 
+Step 2: Add the “commons-jexl3” dependency to the project. 
 
-package com.mine.learning.dvipa;
+       `<dependency>`
+		`<groupId>org.apache.commons</groupId>`
+		`<artifactId>commons-jexl3</artifactId>`
+		`<version>3.0</version>`
+	`</dependency>`
 
-import org.apache.commons.jexl3.JexlBuilder;
-import org.apache.commons.jexl3.JexlContext;
-import org.apache.commons.jexl3.JexlEngine;
-import org.apache.commons.jexl3.JexlExpression;
-import org.apache.commons.jexl3.MapContext;
 
-public class JexlDemoSystemOut {
+Step 3:  Create a new class “JexlDemoSystemOut” in the pacakge “com.mine.learning.dvipa” and add the following code. 
 
-	public static void main(String[] args) {
-		JexlEngine jexl = new JexlBuilder().create();
+`public class JexlDemoSystemOut {`
 
-		JexlContext context = new MapContext();
+	`public static void main(String[] args) {`
+		`JexlEngine jexl = new JexlBuilder().create();`
 
-		context.set("out", System.out);
+		`JexlContext context = new MapContext();`
 
-		JexlExpression e = jexl
-				.createExpression("out.println(\"Printing Message\")");
-		e.evaluate(context);
+		`context.set("out", System.out);`
 
-	}
-}
+		`JexlExpression e = jexl`
+				`.createExpression("out.println(\"Printing Message\")");`
+		`e.evaluate(context);`
+
+	`}`
+`}`
 
 
 
