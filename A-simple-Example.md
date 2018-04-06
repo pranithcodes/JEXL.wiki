@@ -1,10 +1,11 @@
 Below example uses Java to print a simple message in the console. We shall understand the maven dependencies and project set-up in 3rd chapter. 
+
 public class JexlDemoSystemOut {
 
 	public static void main(String[] args) {
 		
 		/* create JexlEngine */
-		JexlEngine jexl = new JexlBuilder().create();
+JexlEngine jexl = new JexlBuilder().create();
 
 		JexlContext context = new MapContext();
 		context.set("out", System.out);
@@ -12,12 +13,14 @@ public class JexlDemoSystemOut {
 		JexlExpression e = jexl
 				.createExpression("out.println(\"Printing Message\")");
 		
-		e.evaluate(context);
+e.evaluate(context);
 
 	}
 }
-Output:
-Printing Message
+
+
+
+# Output:Printing Message
 
 
 
